@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include("partials/header.ejs") %>
+
+<body class="text-center">
+    <h1 class="bg-secondary text-white p-4">Fake Information</h1>
+    <%- include("partials/navbar.ejs") %>
+
+    <form id="routeForm">
+        <div class="form-floating">
+            <select class="form-select" id="floatingSelect" aria-label="Floating label select example">
+                <option value="/user">User Information</option>
+                <option value="/company">Comapny Information</option>
+                <option value="/product">Product Information</option>
+                <option value="/books">Book Information</option>
+            </select>
+            <label for="floatingSelect">Select Random Fake Information</label>
+        </div>
+        <br>
+        <hr>
+        <button type="submit">Go</button>
+    </form>
+
+    <script>
+        let form = document.querySelector("#routeForm");
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            let select = document.querySelector("#floatingSelect");
+            let route = select.value;
+
+            if (route) {
+                window.location.href = route;
+            }
+        });
+    </script>
+</body>
+</html>

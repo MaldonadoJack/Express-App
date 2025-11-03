@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <%- include("partials/header.ejs") %>
+
+<body class="text-center">
+    <h1 class="bg-secondary text-white p-4">Company Information</h1>
+    <%- include("partials/navbar.ejs") %>
+
+    <p>ID: <%= companyId %></p>
+    <p>Name: <%= companyName %></p>
+    <p>Address: <%= companyAddress %>, <%= companyCity %>, <%= companyCountry %></p>
+</body>
+</html>
